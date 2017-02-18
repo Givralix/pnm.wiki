@@ -14,7 +14,7 @@ Returns self.maxval.
 
 Changes self.maxval to new_maxval and adapts the picture data to the new maximum value.
 
-	self.new(data : Array(UInt8)
+	self.new(data : Array(UInt8))
 
 Creates a new PNM::PGM object from a raw PPM file.
 
