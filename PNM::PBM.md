@@ -10,7 +10,7 @@ Returns self.height.
 
 Creates a new PNM::PBM object from a raw PPM file.
 
-	self.new(width: Int32, height : Int32, data : Slice(UInt8))
+	self.new(@width: Int32, @height : Int32, @data : Slice(UInt8))
 
 Creates a new PNM::PBM object from attributes.
 
