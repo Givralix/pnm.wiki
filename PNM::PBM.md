@@ -6,7 +6,7 @@ Returns self.data.
 
 Returns self.height.
 
-	self.new(data : Array(UInt8)
+	self.new(data : Array(UInt8))
 
 Creates a new PNM::PBM object from a raw PPM file.
 
