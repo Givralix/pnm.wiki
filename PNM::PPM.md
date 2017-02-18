@@ -42,7 +42,7 @@ Returns the picture converted to a PNM::PBM object with a threshold of 128.
 
 Returns the picture converted to a PNM::PBM object with a specified threshold.
 
-	self.to_pbm
+	self.to_pgm
 
 Returns the picture converted to a PNM::PGM object.
 
