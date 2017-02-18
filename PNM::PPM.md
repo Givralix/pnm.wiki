@@ -22,11 +22,11 @@ Returns self.maxval.
 
 Changes self.maxval to new_maxval and adapts the picture data to the new maximum value.
 
-	self.new(data : Array(UInt8))
+	self.new(data : Slice(UInt8))
 
 Creates a new PNM::PPM object from a raw PPM file.
 
-	self.new(width: Int32, height : Int32, maxval : Int32, data : Array(UInt8))
+	self.new(width: Int32, height : Int32, maxval : Int32, data : Slice(UInt8))
 
 Creates a new PNM::PPM object from attributes.
 
